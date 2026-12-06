@@ -1,0 +1,208 @@
+{
+  "seo": {
+    "title": null,
+    "description": "Geo Antony's portfolio of stylized 3D props, characters, and modeling studies.",
+    "language": "en"
+  },
+  "identity": {
+    "name": "Geo Antony",
+    "brandFirst": null,
+    "brandLast": null,
+    "role": "3D Designer"
+  },
+  "theme": {
+    "background": "#10110f",
+    "accent": "#d6f875"
+  },
+  "navigation": [
+    {
+      "label": "Work",
+      "section": "work"
+    },
+    {
+      "label": "About",
+      "section": "about"
+    },
+    {
+      "label": "Contact",
+      "section": "contact"
+    }
+  ],
+  "hero": {
+    "nameFirstLine": null,
+    "nameSecondLine": null,
+    "description": "Stylized props, playful forms, and objects with a story of their own.",
+    "buttonLabel": "Explore the work",
+    "featuredLabel": "Featured project",
+    "featuredProjectId": "wandering-wagon"
+  },
+  "work": {
+    "eyebrow": "Portfolio",
+    "heading": "Selected work",
+    "headingAccent": ".",
+    "allLabel": "All work",
+    "categories": [
+      {
+        "id": "props",
+        "label": "Props"
+      },
+      {
+        "id": "characters",
+        "label": "Characters"
+      },
+      {
+        "id": "studies",
+        "label": "Studies"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About",
+    "heading": null,
+    "headingAccent": ".",
+    "description": "I'm a 3D designer exploring stylized forms through fantasy props, character fan art, and modeling studies. I'm drawn to bold silhouettes, playful proportions, and the small details that give an object personality."
+  },
+  "footer": {
+    "copyright": null,
+    "backToTop": "Back to top"
+  },
+  "interface": {
+    "skip": "Skip to the portfolio",
+    "home": "Home",
+    "navigation": "Main navigation",
+    "filters": "Filter by project type",
+    "singularResult": "1 project shown.",
+    "pluralResults": "{count} projects shown.",
+    "emptyWork": "No projects to show.",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "projects": [
+    {
+      "id": "wandering-wagon",
+      "title": "Wandering Wagon",
+      "category": "props",
+      "label": "Fantasy prop",
+      "description": "Dangling ornaments, a crooked roof, and oversized wheels give this fantasy wagon its silhouette.",
+      "image": {
+        "file": "wandering-wagon.png",
+        "alt": "Three-quarter view of a fantasy wagon with green wheels and a crooked purple roof",
+        "width": 494,
+        "height": 490
+      },
+      "visible": true
+    },
+    {
+      "id": "retro-blaster",
+      "title": "Retro Blaster",
+      "category": "props",
+      "label": "Sci-fi prop",
+      "description": "A chunky science-fiction prop with rounded panels and muted blocks of color.",
+      "image": {
+        "file": "retro-blaster.png",
+        "alt": "Stylized science-fiction blaster with blue, green, and mauve components",
+        "width": 642,
+        "height": 404
+      },
+      "visible": true
+    },
+    {
+      "id": "carved-blade",
+      "title": "Carved Blade",
+      "category": "props",
+      "label": "Fantasy prop",
+      "description": "A curved fantasy blade with carved grooves, chipped edges, and a wrapped grip.",
+      "image": {
+        "file": "carved-blade.png",
+        "alt": "Curved fantasy blade with carved grooves and a brown wrapped grip",
+        "width": 332,
+        "height": 551
+      },
+      "visible": true
+    },
+    {
+      "id": "voltorb",
+      "title": "Voltorb",
+      "category": "characters",
+      "label": "Character fan art",
+      "description": "A Voltorb fan study focused on expression within a simple spherical form.",
+      "image": {
+        "file": "voltorb.png",
+        "alt": "Red and white spherical Voltorb with an angry expression",
+        "width": 505,
+        "height": 382
+      },
+      "visible": true
+    },
+    {
+      "id": "steak",
+      "title": "Marbled Steak",
+      "category": "props",
+      "label": "Food prop",
+      "description": "A stylized food prop with a bright marbling pattern and a softened, chunky silhouette.",
+      "image": {
+        "file": "steak.png",
+        "alt": "Stylized steak with bold red marbling and a pale outer edge",
+        "width": 667,
+        "height": 385
+      },
+      "visible": true
+    },
+    {
+      "id": "axe",
+      "title": "Battle Axe",
+      "category": "studies",
+      "label": "Modeling study",
+      "description": "A silhouette study with a chipped axe head and a pointed counterweight.",
+      "image": {
+        "file": "axe.webp",
+        "alt": "Clay-colored viewport model of an axe with a chipped head",
+        "width": 333,
+        "height": 465
+      },
+      "visible": true
+    },
+    {
+      "id": "sword",
+      "title": "Broad Sword",
+      "category": "studies",
+      "label": "Modeling study",
+      "description": "A faceted blade study with a broad profile, a flat guard, and a small nick in the edge.",
+      "image": {
+        "file": "sword.webp",
+        "alt": "Clay-colored viewport model of a broad, faceted sword",
+        "width": 173,
+        "height": 464
+      },
+      "visible": true
+    },
+    {
+      "id": "polearms",
+      "title": "Polearm Variations",
+      "category": "studies",
+      "label": "Modeling study",
+      "description": "Three variations on a polearm exploring blade width, guards, and proportions.",
+      "image": {
+        "file": "polearms.webp",
+        "alt": "Three clay-colored polearm models shown side by side",
+        "width": 406,
+        "height": 464
+      },
+      "visible": true
+    }
+  ],
+  "contact": {
+    "title": null,
+    "eyebrow": "Contact",
+    "heading": "Get in touch",
+    "headingAccent": ".",
+    "description": "For 3D design projects, collaborations, and portfolio enquiries.",
+    "detailsHeading": "Reach out",
+    "emailLabel": "Email",
+    "email": null,
+    "links": [],
+    "emptyMessage": "Contact details will be available here soon.",
+    "skip": "Skip to contact details"
+  }
+}

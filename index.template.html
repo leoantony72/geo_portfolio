@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="{{language}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="{{background}}">
+  <meta name="description" content="{{seoDescription}}">
+  <title>{{seoTitle}}</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>:root { --bg: {{background}}; --lime: {{accent}}; }</style>
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work">{{skip}}</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="#top" aria-label="{{homeLabel}}"><span class="brand-mark" aria-hidden="true"></span> {{brandFirst}}<span class="brand-last">{{brandLast}}</span></a>
+    <nav aria-label="{{navigationLabel}}">{{navLinks}}</nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="cross" aria-hidden="true"></span> {{role}}</p>
+          <h1 id="hero-title">{{nameFirstLine}}<br><span>{{nameSecondLine}}</span></h1>
+          <p class="hero-description">{{heroDescription}}</p>
+          <a class="primary-action" href="#work">{{heroButton}}</a>
+        </div>
+        {{featured}}
+      </div>
+    </section>
+    <section class="work-section shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="cross" aria-hidden="true"></span> {{workEyebrow}}</p><h2 id="work-title">{{workHeading}}<span>{{workAccent}}</span></h2></div>
+        <div class="filters" role="group" aria-label="{{filterLabel}}" hidden>
+          {{filterButtons}}
+        </div>
+      </div>
+      <p class="visually-hidden" id="filter-status" role="status" data-singular="{{singularResult}}" data-plural="{{pluralResults}}"></p>
+      <div class="work-grid">
+        {{projects}}
+      </div>
+    </section>
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="shell about-inner">
+        <div><p class="eyebrow"><span class="cross" aria-hidden="true"></span> {{aboutEyebrow}}</p><h2 id="about-title">{{aboutHeading}}<span>{{aboutAccent}}</span></h2></div>
+        <p>{{aboutDescription}}</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell site-footer"><small>{{copyright}}</small><a href="#top">{{backToTop}}</a></footer>
+  <dialog class="lightbox" aria-labelledby="project-title">
+    <div class="dialog-header"><p class="eyebrow" id="project-category"></p><button type="button" class="close-dialog" autofocus>{{close}}</button></div>
+    <img class="dialog-image" alt="">
+    <div class="dialog-caption">
+      <div><h2 id="project-title"></h2><p id="project-description"></p></div>
+      <div class="dialog-controls"><button type="button" data-step="-1">{{previous}}</button><button type="button" data-step="1">{{next}}</button></div>
+    </div>
+  </dialog>
+</body>
+</html>

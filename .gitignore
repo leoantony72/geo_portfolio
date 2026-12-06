@@ -1,0 +1,22 @@
+# Build output. Keep the source assets, CSS, and JS under dist/.
+/dist/index.html
+/dist/contact.html
+
+# Local hosting configuration
+/.vercel/
+/.openai/hosting.json
+
+# Dependencies, logs, and secrets
+/node_modules/
+*.log
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Editor and OS files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
