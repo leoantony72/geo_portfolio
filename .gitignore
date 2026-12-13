@@ -1,6 +1,5 @@
-# Build output. Keep the source assets, CSS, and JS under dist/.
-/dist/index.html
-/dist/contact.html
+# Vite build output
+/dist/
 
 # Local hosting configuration
 /.vercel/

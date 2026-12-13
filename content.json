@@ -198,11 +198,12 @@
     "heading": "Get in touch",
     "headingAccent": ".",
     "description": "For 3D design projects, collaborations, and portfolio enquiries.",
-    "detailsHeading": "Reach out",
+    "detailsHeading": "Send a message",
     "emailLabel": "Email",
-    "email": null,
+    "email": "geoantony132@gmail.com",
     "links": [],
     "emptyMessage": "Contact details will be available here soon.",
-    "skip": "Skip to contact details"
+    "skip": "Skip to contact details",
+    "discord": "jjkgeoleo"
   }
 }

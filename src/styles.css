@@ -129,14 +129,11 @@ body:has(.lightbox[open]) { overflow: hidden; }
 
 .hero-inner:not(:has(.hero-art)) { grid-template-columns: 1fr; }
 
-.site-header nav a[aria-current="page"] { color: var(--lime); }
-.contact-page { display: flex; flex-direction: column; min-height: 100svh; }
-.contact-main { display: grid; align-items: center; flex: 1; }
-.contact-inner { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: clamp(2rem, 7vw, 7rem); padding-block: clamp(3rem, 10vw, 9rem); }
-.contact-intro h1 { margin-block: 1.1rem 1.45rem; font-size: clamp(3.6rem, 8vw, 7rem); line-height: .94; }
+.contact-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: clamp(2rem, 6vw, 6rem); padding-block: clamp(3rem, 7vw, 6rem); }
+.contact-intro h2 { margin-block: 1.1rem 1.45rem; font-size: clamp(2.75rem, 6vw, 5.5rem); }
 .contact-description { max-width: 38ch; color: var(--muted); font-size: 1.15rem; }
 .contact-card { position: relative; min-width: 0; padding: clamp(1.6rem, 4vw, 2.5rem); border: 1px solid #b5d18a32; background: var(--panel); overflow-wrap: anywhere; }
-.contact-card h2 { margin: 0 0 .95rem; font-size: clamp(1.35rem, 3vw, 2rem); letter-spacing: -.045em; }
+.contact-card h3 { margin: 0 0 .95rem; font-size: clamp(1.35rem, 3vw, 2rem); letter-spacing: -.045em; }
 .contact-card p { color: var(--muted); }
 .contact-methods { margin: 0; padding: 0; list-style: none; }
 .contact-methods a { display: block; padding: .75rem 0; border-top: 1px solid var(--line); color: var(--lime); }
@@ -151,3 +148,21 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .brand-mark { margin-right: .2rem; }
 }
 
+
+.contact-methods { margin-top: 1.5rem; }
+.contact-methods .contact-handle { padding: .75rem 0; border-top: 1px solid var(--line); color: var(--cream); }
+.contact-form { display: grid; gap: .85rem; }
+.contact-form label { display: grid; gap: .35rem; min-width: 0; color: var(--cream); font-size: .875rem; }
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: .6rem .7rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--cream);
+  font: inherit;
+}
+.contact-form textarea { resize: vertical; }
+.contact-form :is(input, textarea):focus-visible { outline-offset: 2px; }
+.contact-form .primary-action { margin-top: .15rem; justify-self: start; }
+.contact-card .contact-form-help, .contact-card .contact-form-error { font-size: .875rem; }
+.contact-card .contact-form-error { color: #ffabab; }
